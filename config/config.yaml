@@ -1,0 +1,14 @@
+data:
+  path: data/iris.csv
+  test_size: 0.2
+  random_state: 100
+
+model:
+  name: logistic_regression
+
+training:
+  random_state: 42
+
+output:
+  model_path: models/model.pkl
+  log_path: logs/results.txt
